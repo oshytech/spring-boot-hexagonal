@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: orders-service-lite
+  web:
+    # Los textos de error de la API salen siempre en inglés. Sin esto, los mensajes de validación
+    # cambiarían con la cabecera Accept-Language o con el idioma de la máquina.
+    locale: en
+    locale-resolver: fixed
